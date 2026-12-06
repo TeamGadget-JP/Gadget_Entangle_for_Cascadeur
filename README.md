@@ -1,3 +1,5 @@
+⚠️Note: GHEC is currently incompatible with Cascadeur 2026.3.1. Development is focused on other projects, and compatibility will be addressed when time permits.
+
 ⚠️Cascadeur 2026.2 Compatibility Status<br>
 Change in installation location (The installation location has changed in 2026.2)<br>
 [Cascadeur installation folder]/resources/scripts/python/scripts/<br>
