@@ -1,14 +1,4 @@
 # Gadget Entangle for Cascadeur (GEC)
-
-> [!IMPORTANT]
-> **Notice: About This Repository**
->
-> With the release of Cascadeur 2026.3 and Unity 6.7 LTS, we are carrying out a major overhaul of our publicly available repositories.
->
-> We are currently consolidating our existing sync tools into a single, unified tool that brings together the best parts of each.
->
-> Once the new tool is released, this repository will be closed after a transition period.
-
 ---
 
 ✅ **Cascadeur 2026.3 supported** (2026-12-07)
